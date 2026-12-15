@@ -1,0 +1,166 @@
+/* ============================================================
+   IIC HOMEPAGE EVENT PHOTO MARQUEE
+   Continuous right-to-left photo-and-caption stream.
+   ============================================================ */
+.home-events {
+  background: var(--c-soft);
+  overflow: hidden;
+  padding-top: var(--s-7);
+  padding-bottom: var(--s-8);
+}
+
+.home-events-heading {
+  margin-bottom: var(--s-6);
+}
+
+.home-events-heading .lead {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.home-event-marquee {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  padding: 4px 0 14px;
+  position: relative;
+}
+
+.home-event-track {
+  display: flex;
+  width: max-content;
+  align-items: stretch;
+  animation: home-event-marquee-scroll 70s linear infinite;
+  will-change: transform;
+}
+
+.home-event-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  gap: 18px;
+  padding-right: 18px;
+}
+
+.home-event-card {
+  display: flex;
+  flex: 0 0 330px;
+  width: 330px;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(27, 42, 140, 0.12);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(18, 30, 92, 0.07);
+}
+
+.home-event-card-image {
+  width: 100%;
+  height: 184px;
+  overflow: hidden;
+  background: #e8ecf7;
+}
+
+.home-event-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-event-card-copy {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px 17px 17px;
+}
+
+.home-event-card-kicker {
+  margin-bottom: 7px;
+  color: var(--c-blue);
+  font-size: 9px;
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+
+.home-event-card h3 {
+  margin: 0 0 7px;
+  color: var(--c-navy);
+  font-family: var(--f-head), Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  line-height: 1.18;
+}
+
+.home-event-card p {
+  margin: 0;
+  color: var(--c-ink-soft);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@keyframes home-event-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 900px) {
+  .home-event-track {
+    animation-duration: 62s;
+  }
+
+  .home-event-card {
+    flex-basis: 300px;
+    width: 300px;
+  }
+
+  .home-event-card-image {
+    height: 172px;
+  }
+}
+
+@media (max-width: 560px) {
+  .home-events {
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-7);
+  }
+
+  .home-events-heading {
+    margin-bottom: var(--s-5);
+  }
+
+  .home-event-group {
+    gap: 13px;
+    padding-right: 13px;
+  }
+
+  .home-event-card {
+    flex-basis: 276px;
+    width: 276px;
+  }
+
+  .home-event-card-image {
+    height: 156px;
+  }
+
+  .home-event-card-copy {
+    padding: 13px 14px 15px;
+  }
+
+  .home-event-card h3 {
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-event-track {
+    animation: none;
+  }
+
+  .home-event-marquee {
+    overflow-x: auto;
+  }
+}
