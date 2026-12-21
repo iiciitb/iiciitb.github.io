@@ -4,8 +4,7 @@
  * - Active nav link
  * - Dynamic footer year
  * - Reveal-on-scroll
- * - Get Help form via mailto (with CCs)
- * - Contact form via mailto (with CCs)
+ * - Get Help, Partner With Us and Contact forms via mailto (with IIC team CCs)
  */
 (function () {
   'use strict';
@@ -42,15 +41,38 @@
   });
 
   // ---- Helper: build a mailto URL with subject + body + cc ----
-  var CC_LIST = 'p11390@iitb.ac.in,prakhar.agrahari@iitb.ac.in';
-  function buildMailto(to, subject, body) {
+  var CC_LIST = 'abhirajpatel.iic@gmail.com,abhinavgupta.iic@gmail.com';
+  function buildMailto(to, subject, body, extraCc) {
+    var cc = CC_LIST.split(',');
+    if (extraCc) cc.push(extraCc);
     return 'mailto:' + to +
-      '?cc=' + encodeURIComponent(CC_LIST) +
+      '?cc=' + encodeURIComponent(cc.join(',')) +
       '&subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(body);
   }
 
-  // ---- Get Help form -> mailto:iic@iitb.ac.in (cc: p11390, prakhar.agrahari) ----
+  // ---- Show IRCC sharing consent only for patent/IP requests ----
+  var patentHelpOption = document.querySelector('input[name="help_types"][value="IP and patents"]');
+  var irccConsentRow = document.getElementById('ircc-consent-row');
+  var irccConsent = document.getElementById('help-ircc-consent');
+  function updateIrccConsentVisibility() {
+    if (!patentHelpOption || !irccConsentRow) return;
+    var isPatentRequest = patentHelpOption.checked;
+    irccConsentRow.hidden = !isPatentRequest;
+    if (!isPatentRequest && irccConsent) irccConsent.checked = false;
+  }
+  if (patentHelpOption) {
+    patentHelpOption.addEventListener('change', updateIrccConsentVisibility);
+    var helpFormForReset = document.getElementById('help-request-form');
+    if (helpFormForReset) {
+      helpFormForReset.addEventListener('reset', function () {
+        window.setTimeout(updateIrccConsentVisibility, 0);
+      });
+    }
+    updateIrccConsentVisibility();
+  }
+
+  // ---- Get Help form -> mailto:iic@iitb.ac.in (cc: IIC team contacts) ----
   var helpForm = document.getElementById('help-request-form');
   if (helpForm) {
     helpForm.addEventListener('submit', function (e) {
@@ -76,9 +98,14 @@
         'Additional notes:',
         fd.get('notes') || '(none)'
       ];
+      var patentRelated = helpTypes.indexOf('IP and patents') !== -1;
+      var shareWithIrcc = patentRelated && irccConsent && irccConsent.checked;
+      if (shareWithIrcc) {
+        lines.push('', 'IRCC sharing consent: Yes. The student has opted in to sharing this patent/IP-related request with IRCC.');
+      }
       var subject = 'Help request from ' + (fd.get('name') || 'student') +
                     (fd.get('department') ? ' (' + fd.get('department') + ')' : '');
-      var url = buildMailto('iic@iitb.ac.in', subject, lines.join('\n'));
+      var url = buildMailto('iic@iitb.ac.in', subject, lines.join('\n'), shareWithIrcc ? 'ipr@ircc.iitb.ac.in' : '');
       window.location.href = url;
 
       var successEl = document.getElementById('help-form-success');
@@ -91,7 +118,36 @@
     });
   }
 
-  // ---- Contact form -> mailto:iic@iitb.ac.in (cc: p11390, prakhar.agrahari) ----
+  // ---- Partner With Us enquiry -> mailto:iic@iitb.ac.in ----
+  var partnerForm = document.getElementById('partner-form');
+  if (partnerForm) {
+    partnerForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var fd = new FormData(partnerForm);
+      var lines = [
+        'Organisation / institution: ' + (fd.get('organisation') || ''),
+        'Contact person: ' + (fd.get('contact') || ''),
+        'Email: ' + (fd.get('email') || ''),
+        'Website: ' + (fd.get('website') || '(not provided)'),
+        'Organisation type: ' + (fd.get('type') || ''),
+        'Collaboration area: ' + (fd.get('area') || ''),
+        '',
+        'Proposal:',
+        fd.get('message') || ''
+      ];
+      var subject = '[Partnership enquiry] ' + (fd.get('organisation') || 'Organisation');
+      window.location.href = buildMailto('iic@iitb.ac.in', subject, lines.join('\n'));
+
+      var successEl = document.getElementById('partner-form-success');
+      if (successEl) {
+        successEl.style.display = 'flex';
+        successEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      partnerForm.reset();
+    });
+  }
+
+  // ---- Contact form -> mailto:iic@iitb.ac.in (cc: IIC team contacts) ----
   var contactForm = document.getElementById('contact-form');
   if (contactForm) {
     contactForm.addEventListener('submit', function (e) {

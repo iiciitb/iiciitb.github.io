@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IIC IIT Bombay | Institution's Innovation Council</title>
-<meta name="description" content="The official Institution's Innovation Council at IIT Bombay. A Ministry of Education, Government of India initiative. Connecting innovators, bodies, and ideas across campus.">
+<meta name="description" content="The Institution’s Innovation Council at IIT Bombay supports innovation and entrepreneurship by connecting students and researchers with campus teams, mentors, facilities and programmes.">
 <meta name="theme-color" content="#1B2A8C">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="assets/css/home-carousel.css">
@@ -17,26 +17,32 @@
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
     <div class="brand-group">
-      <a href="index.html" class="brand brand--mark" aria-label="Institution's Innovation Council, IIT Bombay home">
-        <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+      <a href="index.html" class="brand brand--mark header-iic-link" aria-label="Institution's Innovation Council, IIT Bombay home" title="IIC IIT Bombay">
+        <img src="assets/img/IIC-Institutional-Logo.png" alt="Institution's Innovation Council — Ministry of Education Initiative" class="header-iic-logo">
       </a>
-
-      <a href="https://www.iitb.ac.in/" class="iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.iitb.ac.in/" class="iitb-logo-link header-iitb-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
         <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
       </a>
-
-      <a href="index.html" class="brand brand--word" tabindex="-1" aria-hidden="true">
-        <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
+      <a href="https://www.dsse.iitb.ac.in/" class="dsse-logo-link header-dsse-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+        <img src="assets/img/DSSE-logo.webp" alt="DSSE logo" class="dsse-logo">
       </a>
+      <span class="brand brand--word brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
     </div>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="council.html">Council</a></li>
+      <li class="nav-dropdown">
+        <a href="council.html" aria-haspopup="true">Council</a>
+        <ul class="nav-submenu">
+          <li><a href="council.html#faculty-council">Faculty</a></li>
+          <li><a href="council.html#student-council">Student</a></li>
+        </ul>
+      </li>
       <li><a href="initiatives.html">Initiatives</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="ecosystem.html">Ecosystem</a></li>
       <li><a href="resources.html">Resources</a></li>
+      <li><a href="collaborate.html">Partner With Us</a></li>
       </ul>
     <div class="nav-cta">
       <a href="help.html" class="btn btn--primary btn--small">Get Help</a>
@@ -53,17 +59,17 @@
     <div class="hero-inner">
       <div class="reveal">
         <span class="eyebrow" style="color: var(--c-gold-2);">A Ministry of Education, Government of India initiative</span>
-        <h1>Where IIT&nbsp;Bombay's <em>innovation</em> begins.</h1>
-        <p class="hero-lead">The official Institution's Innovation Council at IIT Bombay. We connect students, bodies, and ideas across campus so that every innovation has a path forward.</p>
+        <h1>Connecting ideas to <em>innovation</em> at IIT&nbsp;Bombay.</h1>
+        <p class="hero-lead">The Institution’s Innovation Council (IIC) at IIT Bombay supports innovation and entrepreneurship across the institute. We connect students and researchers with campus teams, mentors, facilities and programmes that help move ideas forward.</p>
         <div class="hero-actions">
           <a href="help.html" class="btn btn--primary btn--large">Get Help</a>
           <a href="about.html" class="btn btn--ghost btn--large">About IIC</a>
         </div>
       </div>
 
-      <div class="hero-art reveal" aria-hidden="true">
+      <div class="hero-art reveal">
         <!-- Hero illustration: IIC at the centre, with smaller outer circles for GESH, DSSE, TRYST, E-CELL and TIH -->
-        <svg viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IIC connected to IRCC, SINE, GESH, BETIC, DSSE, Maker Space, TRYST, Tinkerers' Lab, E-CELL, Research Park and TIH">
+        <svg width="768" height="768" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IIC connected by equally sized branches to IRCC, GESH, BETIC, DSSE, Maker Space, TRYST, ITC, Tinkerers' Lab, E-CELL, Research Park, TIH and SINE">
           <defs>
             <radialGradient id="glow" cx="50%" cy="50%" r="50%">
               <stop offset="0%" stop-color="#F5A623" stop-opacity="0.42"/>
@@ -80,26 +86,27 @@
             </linearGradient>
           </defs>
 
-          <!-- circular guide rings -->
-          <circle cx="410" cy="389" r="265" fill="none" stroke="rgba(255,255,255,0.20)" stroke-dasharray="5 8"/>
+          <!-- Circular guide rings. Every campus branch meets the same outer radius. -->
+          <circle cx="410" cy="389" r="260" fill="none" stroke="rgba(255,255,255,0.20)" stroke-dasharray="5 8"/>
           <circle cx="410" cy="389" r="177" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="2"/>
 
-          <!-- spokes from the centre to every body -->
+          <!-- Twelve equal-length spokes, one for each campus partner. -->
           <g stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-linecap="round">
-            <line x1="410" y1="389" x2="410" y2="132"/>
-            <line x1="410" y1="389" x2="550" y2="173"/>
-            <line x1="410" y1="389" x2="645" y2="282"/>
-            <line x1="410" y1="389" x2="663" y2="426"/>
-            <line x1="410" y1="389" x2="607" y2="557"/>
-            <line x1="410" y1="389" x2="483" y2="636"/>
-            <line x1="410" y1="389" x2="339" y2="636"/>
-            <line x1="410" y1="389" x2="214" y2="557"/>
-            <line x1="410" y1="389" x2="157" y2="426"/>
-            <line x1="410" y1="389" x2="177" y2="282"/>
-            <line x1="410" y1="389" x2="273" y2="173"/>
+            <line x1="410" y1="389" x2="410" y2="129"/>
+            <line x1="410" y1="389" x2="540" y2="163.833395"/>
+            <line x1="410" y1="389" x2="635.166605" y2="259"/>
+            <line x1="410" y1="389" x2="670" y2="389"/>
+            <line x1="410" y1="389" x2="635.166605" y2="519"/>
+            <line x1="410" y1="389" x2="540" y2="614.166605"/>
+            <line x1="410" y1="389" x2="410" y2="649"/>
+            <line x1="410" y1="389" x2="280" y2="614.166605"/>
+            <line x1="410" y1="389" x2="184.833395" y2="519"/>
+            <line x1="410" y1="389" x2="150" y2="389"/>
+            <line x1="410" y1="389" x2="184.833395" y2="259"/>
+            <line x1="410" y1="389" x2="280" y2="163.833395"/>
           </g>
 
-          <!-- four small gold satellites -->
+          <!-- Four small gold satellites around the central IIC hub. -->
           <g fill="#FFC15C">
             <circle cx="410" cy="270" r="6"/>
             <circle cx="529" cy="389" r="6"/>
@@ -107,34 +114,36 @@
             <circle cx="293" cy="389" r="6"/>
           </g>
 
-          <!-- Outer bodies. GESH, DSSE, TRYST, E-CELL and TIH are slightly smaller. -->
+          <!-- Outer partners. GESH, DSSE, TRYST, E-CELL and TIH retain their slightly smaller size. -->
           <g fill="url(#node)">
-            <circle cx="410" cy="132" r="53"/>
-            <circle cx="550" cy="173" r="47"/>
-            <circle cx="645" cy="282" r="53"/>
-            <circle cx="663" cy="426" r="47"/>
-            <circle cx="607" cy="557" r="53"/>
-            <circle cx="483" cy="636" r="47"/>
-            <circle cx="339" cy="636" r="53"/>
-            <circle cx="214" cy="557" r="47"/>
-            <circle cx="157" cy="426" r="53"/>
-            <circle cx="177" cy="282" r="47"/>
-            <circle cx="273" cy="173" r="53"/>
+            <circle cx="410" cy="129" r="53"/>
+            <circle cx="540" cy="163.833395" r="47"/>
+            <circle cx="635.166605" cy="259" r="53"/>
+            <circle cx="670" cy="389" r="47"/>
+            <circle cx="635.166605" cy="519" r="53"/>
+            <circle cx="540" cy="614.166605" r="47"/>
+            <circle cx="410" cy="649" r="53"/>
+            <circle cx="280" cy="614.166605" r="53"/>
+            <circle cx="184.833395" cy="519" r="47"/>
+            <circle cx="150" cy="389" r="53"/>
+            <circle cx="184.833395" cy="259" r="47"/>
+            <circle cx="280" cy="163.833395" r="53"/>
           </g>
 
-          <!-- Labels -->
+          <!-- Partner labels. ITC has the same prominence as the other full-size partners. -->
           <g fill="#1B2A8C" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700">
-            <text x="410" y="138" font-size="18">IRCC</text>
-            <text x="550" y="179" font-size="16">GESH</text>
-            <text x="645" y="288" font-size="18">BETIC</text>
-            <text x="663" y="432" font-size="16">DSSE</text>
-            <text x="607" y="552" font-size="16"><tspan x="607">Maker</tspan><tspan x="607" dy="19">Space</tspan></text>
-            <text x="483" y="642" font-size="16">TRYST</text>
-            <text x="339" y="630" font-size="15"><tspan x="339">Tinkerers'</tspan><tspan x="339" dy="19">Lab</tspan></text>
-            <text x="214" y="563" font-size="15">E-CELL</text>
-            <text x="157" y="420" font-size="15"><tspan x="157">Research</tspan><tspan x="157" dy="20">Park</tspan></text>
-            <text x="177" y="288" font-size="16">TIH</text>
-            <text x="273" y="179" font-size="18">SINE</text>
+            <text x="410" y="135" font-size="18">IRCC</text>
+            <text x="540" y="170" font-size="16">GESH</text>
+            <text x="635.166605" y="265" font-size="18">BETIC</text>
+            <text x="670" y="395" font-size="16">DSSE</text>
+            <text x="635.166605" y="514" font-size="16"><tspan x="635">Maker</tspan><tspan x="635" dy="19">Space</tspan></text>
+            <text x="540" y="620" font-size="16">TRYST</text>
+            <text x="410" y="655" font-size="17">ITC</text>
+            <text x="280" y="608" font-size="15"><tspan x="280">Tinkerers'</tspan><tspan x="280" dy="19">Lab</tspan></text>
+            <text x="184.833395" y="525" font-size="15">E-CELL</text>
+            <text x="150" y="383" font-size="15"><tspan x="150">Research</tspan><tspan x="150" dy="20">Park</tspan></text>
+            <text x="184.833395" y="265" font-size="16">TIH</text>
+            <text x="280" y="170" font-size="18">SINE</text>
           </g>
 
           <!-- Central IIC hub -->
@@ -448,166 +457,112 @@
 </section>
 
 <!-- ====================== WHAT IIC DOES ====================== -->
-<section class="section">
+<section class="section home-what" id="what-iic-does">
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
       <span class="eyebrow">What IIC Does</span>
-      <h2>Four things IIC does at IIT&nbsp;Bombay, every year.</h2>
+      <h2>How IIC supports innovation at IIT&nbsp;Bombay.</h2>
       <div class="divider" style="margin: 16px auto 0;"></div>
     </div>
 
-    <div class="grid grid--4">
-      <div class="card reveal">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+    <div class="what-panels reveal" id="what-panels" aria-label="Four key functions of IIC">
+      <article class="what-panel is-active" tabindex="0" aria-expanded="true">
+        <div class="what-panel-top">
+          <span class="what-panel-number">01</span>
+          <span class="what-panel-tag">Calendar</span>
         </div>
-        <div class="card-eyebrow">Calendar</div>
-        <h3>Coordinate the MIC calendar</h3>
-        <p>Completing and reporting every national innovation activity each quarter, directly to the Ministry of Education.</p>
-        <a class="card-link" href="events.html">See the calendar</a>
-      </div>
+        <div class="what-panel-bottom">
+          <div>
+            <h3>Coordinate the MIC calendar</h3>
+            <div class="what-panel-detail"><div>
+              <p>Plan, coordinate and report innovation activities aligned with the Ministry of Education’s Innovation Cell calendar.</p>
+              <a class="what-panel-link" href="events.html">See the calendar</a>
+            </div></div>
+          </div>
+          <span class="what-panel-arrow" aria-hidden="true">↗</span>
+        </div>
+      </article>
 
-      <div class="card reveal">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="12" cy="6" r="3"/><path d="M8 11l3-3M16 11l-3-3"/></svg>
+      <article class="what-panel" tabindex="0" aria-expanded="false">
+        <div class="what-panel-top">
+          <span class="what-panel-number">02</span>
+          <span class="what-panel-tag">Campus Connect</span>
         </div>
-        <div class="card-eyebrow">Connect</div>
-        <h3>Connect campus bodies</h3>
-        <p>Collaborating with SINE, Research Park, IRCC, BETIC, Tinkerers' Lab, and student clubs to surface their work to the right people.</p>
-        <a class="card-link" href="ecosystem.html">Meet the ecosystem</a>
-      </div>
+        <div class="what-panel-bottom">
+          <div>
+            <h3>Campus Connect</h3>
+            <div class="what-panel-detail"><div>
+              <p>Connect students and researchers with the right campus teams, facilities, mentors and programmes—from an early idea to a working prototype or venture.</p>
+              <a class="what-panel-link" href="ecosystem.html">Explore Campus Connect</a>
+            </div></div>
+          </div>
+          <span class="what-panel-arrow" aria-hidden="true">↗</span>
+        </div>
+      </article>
 
-      <div class="card reveal">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.5 7 7.5 1.1-5.5 5.3 1.3 7.6L12 19.7 5.2 23l1.3-7.6L1 10.1l7.5-1.1z"/></svg>
+      <article class="what-panel" tabindex="0" aria-expanded="false">
+        <div class="what-panel-top">
+          <span class="what-panel-number">03</span>
+          <span class="what-panel-tag">Initiatives</span>
         </div>
-        <div class="card-eyebrow">Programmes</div>
-        <h3>Run national programmes</h3>
-        <p>SIH, KAPILA, YUKTI, and the HULT Prize. We have hosted the HULT Prize National Finale at IIT Bombay for two consecutive years.</p>
-        <a class="card-link" href="initiatives.html">View programmes</a>
-      </div>
+        <div class="what-panel-bottom">
+          <div>
+            <h3>Run campus and national initiatives</h3>
+            <div class="what-panel-detail"><div>
+              <p>Deliver campus-level activities and coordinate participation in national innovation initiatives such as Smart India Hackathon, KAPILA, YUKTI and the Hult Prize.</p>
+              <a class="what-panel-link" href="initiatives.html">View initiatives</a>
+            </div></div>
+          </div>
+          <span class="what-panel-arrow" aria-hidden="true">↗</span>
+        </div>
+      </article>
 
-      <div class="card reveal">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <article class="what-panel" tabindex="0" aria-expanded="false">
+        <div class="what-panel-top">
+          <span class="what-panel-number">04</span>
+          <span class="what-panel-tag">Support</span>
         </div>
-        <div class="card-eyebrow">Support</div>
-        <h3>Support student innovators</h3>
-        <p>Answering questions, routing requests, and helping every idea on campus find its next concrete step.</p>
-        <a class="card-link" href="help.html">Get help</a>
-      </div>
+        <div class="what-panel-bottom">
+          <div>
+            <h3>Support student innovators</h3>
+            <div class="what-panel-detail"><div>
+              <p>Help innovators find a mentor, lab, prototype facility, incubation pathway or the next practical step for their idea.</p>
+              <a class="what-panel-link" href="help.html">Get help</a>
+            </div></div>
+          </div>
+          <span class="what-panel-arrow" aria-hidden="true">↗</span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ====================== CONNECTOR SECTION ====================== -->
-<section class="connector">
-  <div class="container">
-    <div class="center reveal" style="margin-bottom: var(--s-7);">
-      <span class="eyebrow">The Connector</span>
-      <h2>One council. Every innovation body on campus.</h2>
-      <p class="lead" style="margin: 0 auto;">IIC sits across the IIT Bombay innovation ecosystem and connects students to the right body at the right stage. We also report every innovation activity on campus to the Ministry of Education.</p>
-      <div class="divider" style="margin: 20px auto 0;"></div>
+<!-- ====================== LEADERSHIP MESSAGE ====================== -->
+<section class="home-leadership" aria-labelledby="home-leadership-title">
+  <div class="container home-leadership-inner">
+    <div>
+      <span class="eyebrow home-leadership-label">Institute leadership</span>
+      <h2 id="home-leadership-title">A message from the Deputy Director.</h2>
     </div>
-
-    <div class="connector-diagram reveal" aria-label="IIC at the centre connected to SINE, IRCC, BETIC, DSSE, Research Park, Tinkerers' Lab, MakerSpace, and Student Clubs">
-      <svg viewBox="0 0 880 540" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; display:block;">
-        <defs>
-          <linearGradient id="centerHub" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#1B2A8C"/>
-            <stop offset="100%" stop-color="#2D4EC8"/>
-          </linearGradient>
-          <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
-            <feOffset dx="0" dy="4" result="offsetblur"/>
-            <feComponentTransfer><feFuncA type="linear" slope="0.18"/></feComponentTransfer>
-            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-          </filter>
-        </defs>
-
-        <!-- soft glow behind IIC -->
-        <circle cx="440" cy="270" r="190" fill="rgba(245,166,35,0.06)"/>
-
-        <!-- connecting lines: IIC to each body -->
-        <g stroke="#1B2A8C" stroke-opacity="0.22" stroke-width="2">
-          <line x1="440" y1="270" x2="440" y2="60"/>
-          <line x1="440" y1="270" x2="640" y2="115"/>
-          <line x1="440" y1="270" x2="720" y2="270"/>
-          <line x1="440" y1="270" x2="640" y2="425"/>
-          <line x1="440" y1="270" x2="440" y2="480"/>
-          <line x1="440" y1="270" x2="240" y2="425"/>
-          <line x1="440" y1="270" x2="160" y2="270"/>
-          <line x1="440" y1="270" x2="240" y2="115"/>
-        </g>
-
-        <!-- subtle dotted orbit ring -->
-        <circle cx="440" cy="270" r="200" fill="none" stroke="#1B2A8C" stroke-opacity="0.08" stroke-dasharray="3 6"/>
-
-        <!-- outer body nodes -->
-        <g>
-          <circle cx="440" cy="60" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text x="440" y="68" text-anchor="middle" font-family="Georgia" font-size="17" fill="#1B2A8C" font-weight="700">SINE</text>
-
-          <circle cx="640" cy="115" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text x="640" y="123" text-anchor="middle" font-family="Georgia" font-size="17" fill="#1B2A8C" font-weight="700">IRCC</text>
-
-          <circle cx="720" cy="270" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text x="720" y="278" text-anchor="middle" font-family="Georgia" font-size="17" fill="#1B2A8C" font-weight="700">BETIC</text>
-
-          <circle cx="640" cy="425" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text x="640" y="433" text-anchor="middle" font-family="Georgia" font-size="17" fill="#1B2A8C" font-weight="700">DSSE</text>
-
-          <circle cx="440" cy="480" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text text-anchor="middle" font-family="Georgia" font-size="14" fill="#1B2A8C" font-weight="700">
-            <tspan x="440" y="478">Research</tspan>
-            <tspan x="440" y="495">Park</tspan>
-          </text>
-
-          <circle cx="240" cy="425" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text text-anchor="middle" font-family="Georgia" font-size="14" fill="#1B2A8C" font-weight="700">
-            <tspan x="240" y="423">Tinkerers'</tspan>
-            <tspan x="240" y="440">Lab</tspan>
-          </text>
-
-          <circle cx="160" cy="270" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text text-anchor="middle" font-family="Georgia" font-size="14" fill="#1B2A8C" font-weight="700">
-            <tspan x="160" y="268">Maker</tspan>
-            <tspan x="160" y="285">Space</tspan>
-          </text>
-
-          <circle cx="240" cy="115" r="52" fill="#ffffff" stroke="#E3E6EE" stroke-width="2" filter="url(#softShadow)"/>
-          <text text-anchor="middle" font-family="Georgia" font-size="14" fill="#1B2A8C" font-weight="700">
-            <tspan x="240" y="113">Student</tspan>
-            <tspan x="240" y="130">Clubs</tspan>
-          </text>
-        </g>
-
-        <!-- centre: IIC -->
-        <circle cx="440" cy="270" r="92" fill="url(#centerHub)" filter="url(#softShadow)"/>
-        <circle cx="440" cy="270" r="92" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="3"/>
-        <text x="440" y="264" text-anchor="middle" font-family="Georgia" font-size="38" font-weight="700" fill="#ffffff">IIC</text>
-        <text x="440" y="296" text-anchor="middle" font-family="Inter, Calibri, sans-serif" font-size="12" letter-spacing="3" fill="#ffffff">IIT BOMBAY</text>
-      </svg>
-    </div>
-
-    <div class="center" style="margin-top: var(--s-6);">
-      <a href="ecosystem.html" class="btn btn--secondary">Explore the full ecosystem &rsaquo;</a>
+    <div class="home-leadership-copy">
+      <p>A note on the role of innovation and entrepreneurship at IIT Bombay, and the opportunities available to students, researchers and the wider institute community, will be shared here.</p>
+      <span class="placeholder-note">Leadership message · Approved copy to be added</span>
     </div>
   </div>
 </section>
 
-<!-- ====================== COUNCIL PREVIEW ====================== -->
-<section class="section section--soft">
+<!-- ====================== PARTNER WITH US ====================== -->
+<section class="section home-join-section" aria-labelledby="home-join-title">
   <div class="container">
-    <div class="center reveal" style="margin-bottom: var(--s-6);">
-      <span class="eyebrow">Leadership</span>
-      <h2>The 2026-27 IIC Council.</h2>
-      <p class="lead" style="margin: 0 auto;">Led by Prof. Milind Atrey, Deputy Director (ART) and President of IIC, with Prof. Sankalp Pratap as Vice President, and a student council driving day-to-day execution.</p>
-      <div class="divider" style="margin: 16px auto 0;"></div>
-    </div>
-
-    <div class="center reveal">
-      <a href="council.html" class="btn btn--secondary">Meet the council &rsaquo;</a>
+    <div class="home-join-band reveal">
+      <div class="home-join-copy">
+        <span class="eyebrow">Get involved</span>
+        <h2 id="home-join-title">Partner With Us.</h2>
+        <p>Collaborate with IIC IIT Bombay on student outreach, mentorship, innovation programmes, industry engagement and opportunities for emerging ideas.</p>
+      </div>
+      <div class="home-join-actions">
+        <a class="btn btn--primary btn--large" href="collaborate.html">Partner With Us <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -621,7 +576,10 @@
           <a href="https://www.iitb.ac.in/" class="iitb-logo-link footer-iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
             <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
           </a>
-          <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+          <img src="assets/img/IIC-mark-transparent.png" alt="IIC symbol" class="brand-logo">
+          <a href="https://www.dsse.iitb.ac.in/" class="footer-dsse-logo-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/DSSE-logo-white.webp" alt="DSSE logo" class="dsse-logo">
+          </a>
           <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
         </div>
         <p>Institution's Innovation Council at IIT Bombay. Established under the Ministry of Education, Government of India.</p>
@@ -646,6 +604,7 @@
           <li><a href="initiatives.html">Initiatives</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="ecosystem.html">Innovation Ecosystem</a></li>
+          <li><a href="collaborate.html">Partner With Us</a></li>
         </ul>
       </div>
 
@@ -672,6 +631,7 @@
   </div>
 </footer>
 
+<script src="assets/js/home-panels.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

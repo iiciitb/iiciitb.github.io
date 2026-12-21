@@ -4,11 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Events | IIC IIT Bombay</title>
-<meta name="description" content="Competitions, hunts, walks and celebration days run by IIC IIT Bombay, plus the MIC academic calendar for AY 2026-27.">
+<meta name="description" content="IIC IIT Bombay events and competitions, completed programmes, and official MIC calendar activities for AY 2026-27.">
 <meta name="theme-color" content="#1B2A8C">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="icon" href="assets/img/IIC-Institutional-Logo-Copy.png" type="image/svg+xml">
 <link rel="icon" href="assets/img/IIC-logo.png" sizes="any">
+
+<style>
+/* Events page additions: responsive MIC document tabs and dynamic monthly section. */
+.mic-tablist {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 auto var(--s-6);
+}
+.mic-tab {
+  appearance: none;
+  border: 1px solid var(--c-rule);
+  border-radius: var(--r-pill);
+  padding: 11px 17px;
+  background: #fff;
+  color: var(--c-ink-soft);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+}
+.mic-tab:hover { border-color: var(--c-blue); color: var(--c-blue); }
+.mic-tab[aria-selected="true"] {
+  background: var(--c-navy);
+  border-color: var(--c-navy);
+  color: #fff;
+}
+.mic-tab-panel { max-width: 980px; margin: 0 auto; }
+.mic-tab-panel[hidden] { display: none !important; }
+.mic-panel-heading { margin: 0 0 var(--s-2); color: var(--c-navy); font-family: var(--f-head); font-size: 22px; }
+.mic-panel-copy { margin: 0 0 var(--s-4); color: var(--c-muted); font-size: 14.5px; line-height: 1.6; }
+.mic-pdf-frame {
+  display: block;
+  width: 100%;
+  height: 680px;
+  border: 1px solid var(--c-rule);
+  border-radius: var(--r-lg);
+  background: #fff;
+  overflow: hidden;
+}
+.mic-panel-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: var(--s-4); }
+.mic-celebration-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); margin: 0 0 var(--s-5); }
+.mic-celebration-item { padding: var(--s-4) var(--s-5); border: 1px solid var(--c-rule); border-radius: var(--r-lg); background: #fff; }
+.mic-celebration-item strong { display: block; margin-bottom: 4px; color: var(--c-navy); font-family: var(--f-head); font-size: 17px; }
+.mic-celebration-item span { color: var(--c-muted); font-size: 13px; }
+.event-note { color: var(--c-muted); font-size: 13px; line-height: 1.55; margin-top: var(--s-3); }
+@media (max-width: 680px) {
+  .mic-tablist { justify-content: flex-start; }
+  .mic-tab { flex: 1 1 calc(50% - 10px); }
+  .mic-pdf-frame { height: 520px; }
+  .mic-celebration-list { grid-template-columns: 1fr; }
+}
+</style>
+
 </head>
 <body>
 
@@ -16,26 +73,32 @@
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
     <div class="brand-group">
-      <a href="index.html" class="brand brand--mark" aria-label="Institution's Innovation Council, IIT Bombay home">
-        <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+      <a href="index.html" class="brand brand--mark header-iic-link" aria-label="Institution's Innovation Council, IIT Bombay home" title="IIC IIT Bombay">
+        <img src="assets/img/IIC-Institutional-Logo.png" alt="Institution's Innovation Council — Ministry of Education Initiative" class="header-iic-logo">
       </a>
-
-      <a href="https://www.iitb.ac.in/" class="iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.iitb.ac.in/" class="iitb-logo-link header-iitb-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
         <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
       </a>
-
-      <a href="index.html" class="brand brand--word" tabindex="-1" aria-hidden="true">
-        <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
+      <a href="https://www.dsse.iitb.ac.in/" class="dsse-logo-link header-dsse-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+        <img src="assets/img/DSSE-logo.webp" alt="DSSE logo" class="dsse-logo">
       </a>
+      <span class="brand brand--word brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
     </div>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="council.html">Council</a></li>
+      <li class="nav-dropdown">
+        <a href="council.html" aria-haspopup="true">Council</a>
+        <ul class="nav-submenu">
+          <li><a href="council.html#faculty-council">Faculty</a></li>
+          <li><a href="council.html#student-council">Student</a></li>
+        </ul>
+      </li>
       <li><a href="initiatives.html">Initiatives</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="ecosystem.html">Ecosystem</a></li>
       <li><a href="resources.html">Resources</a></li>
+      <li><a href="collaborate.html">Partner With Us</a></li>
       </ul>
     <div class="nav-cta">
       <a href="help.html" class="btn btn--primary btn--small">Get Help</a>
@@ -51,73 +114,79 @@
   <div class="container">
     <div class="page-hero-inner reveal">
       <h1>Events &amp; <em>Competitions.</em></h1>
-      <p class="lead">What is open right now, what comes round every year, and the full MIC academic calendar for this tenure.</p>
+      <p class="lead">Explore upcoming and completed events organised by IIC IIT Bombay, alongside official Ministry's Innovation Cell calendar activities.</p>
     </div>
   </div>
 </section>
 
-<!-- ====================== OPEN NOW ====================== -->
-<!--
-  MAINTAINING THIS SECTION
-  Move an entry to "Through the year" or delete it once it has passed.
-  If nothing is open, delete this whole <section> - an empty "Open now"
-  heading looks worse than no heading at all.
--->
-<section class="section">
+<!-- ====================== HAPPENING THIS MONTH ====================== -->
+<!-- Add a dated event row here only after its date is confirmed. The section hides automatically when no future event remains in the current month. -->
+<section class="section" id="happening-this-month" data-happening-month hidden>
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
-      <span class="eyebrow">Open now</span>
+      <span class="eyebrow">Current month</span>
       <h2>Happening this month.</h2>
-      <p class="lead" style="margin: 0 auto;">Live competitions and events you can still take part in.</p>
+      <p class="lead" style="margin: 0 auto;">Confirmed IIC events taking place later this month.</p>
       <div class="divider" style="margin: 16px auto 0;"></div>
     </div>
-
-    <div class="event-list">
-
-      <article class="event-row reveal">
-        <div class="event-date" aria-hidden="true">
-          <span class="event-day">20</span>
-          <span class="event-month">Oct</span>
-        </div>
-        <div class="event-content">
-          <span class="pill pill--gold event-category">Entries close 20 October</span>
-          <h3>Ideas to Impact &mdash; Poster Making Competition</h3>
-          <p class="event-organiser">IIC IIT Bombay &middot; Registration on Unstop</p>
-          <p>Design a poster on <em>Ideas to Impact: Reimagining Innovation and Entrepreneurship at IIT Bombay</em>, across five sub-themes. Open to any student enrolled at a college or university, not only IIT Bombay. Entries are shared publicly on Instagram and LinkedIn tagging IIC.</p>
-          <a class="card-link" href="https://unstop.com" target="_blank" rel="noopener noreferrer">Register on Unstop</a>
-        </div>
-      </article>
-
-      <article class="event-row reveal">
-        <div class="event-date" aria-hidden="true">
-          <span class="event-day">24</span>
-          <span class="event-month">Oct</span>
-        </div>
-        <div class="event-content">
-          <span class="pill pill--blue event-category">24&ndash;25 October</span>
-          <h3>Campus Treasure Hunt</h3>
-          <p class="event-organiser">IIC IIT Bombay &middot; Teams register on the hunt portal</p>
-          <p>A two-day hunt across the institute. Teams register, receive one hint at a time, and upload a photograph at each location for the coordinating team to verify. Run in place of the conventional orientation, as a way for new students to find their way around the campus.</p>
-        </div>
-      </article>
-
+    <div class="event-list" data-month-event-list>
+      <!-- Example format for a confirmed event: <article class="event-row reveal" data-event-date="2026-12-28"> ... </article> -->
     </div>
   </div>
 </section>
 
-<!-- ====================== THROUGH THE YEAR ====================== -->
-<section class="section section--soft">
+<!-- ====================== UPCOMING EVENTS ====================== -->
+<section class="section" id="upcoming-events" data-upcoming-events data-transition-after="2027-01-16">
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
-      <span class="eyebrow">Every year</span>
-      <h2>Through the year.</h2>
-      <p class="lead" style="margin: 0 auto;">The events IIC IIT Bombay runs or hosts each academic year.</p>
+      <span class="eyebrow">Next on the IIC calendar</span>
+      <h2>Upcoming Events.</h2>
+      <p class="lead" style="margin: 0 auto;">Events being prepared by IIC IIT Bombay. After 16 January 2027, these listings will move automatically into IIC Events and this section will disappear.</p>
       <div class="divider" style="margin: 16px auto 0;"></div>
     </div>
 
-    <div class="event-list">
+    <div class="event-list" data-upcoming-event-list>
+      <article class="event-row reveal" data-upcoming-event data-event-date="2027-01-16">
+        <div class="event-date" aria-hidden="true">
+          <span class="event-day">16</span>
+          <span class="event-month">Jan 2027</span>
+        </div>
+        <div class="event-content">
+          <span class="pill pill--gold event-category">Upcoming</span>
+          <h3>Youth of Today (YoT)</h3>
+          <p class="event-organiser">IIC IIT Bombay · 16 January 2027</p>
+          <p>A student-led platform bringing together students, founders, entrepreneurs, mentors and industry professionals to exchange ideas, showcase emerging ventures and build meaningful connections. The inaugural edition is being prepared for IIT Bombay.</p>
+        </div>
+      </article>
 
-      <article class="event-row reveal">
+      <article class="event-row reveal" data-upcoming-event data-event-date="">
+        <div class="event-date" aria-hidden="true">
+          <span class="event-day">TBA</span>
+          <span class="event-month">Date</span>
+        </div>
+        <div class="event-content">
+          <span class="pill pill--blue event-category">Upcoming</span>
+          <h3>Know Your Prof</h3>
+          <p class="event-organiser">IIC IIT Bombay · Date to be announced</p>
+          <p>A research-to-student interaction featuring professors who have joined IIT Bombay in the last five years. Professors introduce their research and set a challenge or task connected to their work. Students with promising ideas or solutions may get an opportunity to take up a project with the professor.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== IIC EVENTS ====================== -->
+<section class="section section--soft" id="iic-events">
+  <div class="container">
+    <div class="center reveal" style="margin-bottom: var(--s-7);">
+      <span class="eyebrow">Organised and coordinated by IIC</span>
+      <h2>IIC events.</h2>
+      <p class="lead" style="margin: 0 auto;">A combined record of IIC-led events, including completed events and programmes that run annually.</p>
+      <div class="divider" style="margin: 16px auto 0;"></div>
+    </div>
+
+    <div class="event-list" data-iic-event-list>
+<article class="event-row reveal">
         <div class="event-date" aria-hidden="true">
           <span class="event-day">HP</span>
           <span class="event-month">Annual</span>
@@ -125,13 +194,13 @@
         <div class="event-content">
           <span class="pill pill--gold event-category">National Finale Host</span>
           <h3>HULT Prize India Nationals</h3>
-          <p class="event-organiser">Hosted at IIT Bombay</p>
-          <p>IIT Bombay hosts the Hult Prize India Nationals, bringing student-led ventures from across the country onto one stage. The programme was recognised as Programme of the Year for the Central &amp; South Asia zone.</p>
+          <p class="event-organiser">IIC IIT Bombay · Hosted at IIT Bombay</p>
+          <p>IIT Bombay hosts the HULT Prize India Nationals, bringing student-led ventures from across the country onto one stage. The programme was recognised as Programme of the Year for the Central &amp; South Asia zone.</p>
           <a class="card-link" href="initiatives.html">More on HULT Prize</a>
         </div>
       </article>
 
-      <article class="event-row reveal">
+<article class="event-row reveal">
         <div class="event-date" aria-hidden="true">
           <span class="event-day">SIH</span>
           <span class="event-month">Annual</span>
@@ -139,13 +208,13 @@
         <div class="event-content">
           <span class="pill pill--blue event-category">Campus round, then nationals</span>
           <h3>Smart India Hackathon</h3>
-          <p class="event-organiser">Ministry of Education &middot; MIC and AICTE</p>
-          <p>IIC runs the campus round and supports teams through the national journey with mentorship and prototyping grants. IIT Bombay has taken Grand Finale wins in each of the past three years.</p>
+          <p class="event-organiser">IIC IIT Bombay · Ministry of Education, MIC and AICTE</p>
+          <p>IIC coordinates the campus participation process and supports teams through the national journey, including mentor routing and relevant prototyping support.</p>
           <a class="card-link" href="initiatives.html">More on SIH</a>
         </div>
       </article>
 
-      <article class="event-row reveal">
+<article class="event-row reveal">
         <div class="event-date" aria-hidden="true">
           <span class="event-day">08</span>
           <span class="event-month">Mar</span>
@@ -153,61 +222,95 @@
         <div class="event-content">
           <span class="pill pill--ghost event-category">International Women's Day</span>
           <h3>The 5K Walk</h3>
-          <p class="event-organiser">IIC IIT Bombay</p>
+          <p class="event-organiser">IIC IIT Bombay · Annual</p>
           <p>A 5K walk on Women's Day bringing students together around wellness and community. The most recent edition added an instant pitching round alongside the walk, giving students a platform to present an idea on the spot.</p>
         </div>
       </article>
 
       <article class="event-row reveal">
         <div class="event-date" aria-hidden="true">
-          <span class="event-day">10%</span>
-          <span class="event-month">Weight</span>
+          <span class="event-day">20</span>
+          <span class="event-month">Oct 2026</span>
         </div>
         <div class="event-content">
-          <span class="pill pill--ghost event-category">MIC prescribed</span>
-          <h3>Celebration Days</h3>
-          <p class="event-organiser">Ministry's Innovation Cell</p>
-          <p>Nationally observed days the Ministry's Innovation Cell asks every IIC to mark, from innovation and intellectual property to entrepreneurship and science. They carry ten per cent of the annual star rating, and the dates are set out in the academic calendar below.</p>
+          <span class="pill pill--ghost event-category">Completed</span>
+          <h3>Ideas to Impact — Poster Making Competition</h3>
+          <p class="event-organiser">IIC IIT Bombay · Entries closed 20 October 2026</p>
+          <p>A poster-making competition on <em>Ideas to Impact: Reimagining Innovation and Entrepreneurship at IIT Bombay</em>, across five sub-themes. Open to students enrolled at colleges and universities.</p>
         </div>
       </article>
 
+      <article class="event-row reveal">
+        <div class="event-date" aria-hidden="true">
+          <span class="event-day">24–25</span>
+          <span class="event-month">Oct 2026</span>
+        </div>
+        <div class="event-content">
+          <span class="pill pill--ghost event-category">Completed</span>
+          <h3>Campus Treasure Hunt</h3>
+          <p class="event-organiser">IIC IIT Bombay · 24–25 October 2026</p>
+          <p>A two-day hunt across the institute. Teams followed clues and uploaded photographs at each location for verification, helping new students discover the campus.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ====================== MIC ACADEMIC CALENDAR ====================== -->
-<section class="section">
+<!-- ====================== OFFICIAL MIC CALENDAR ====================== -->
+<section class="section section--soft">
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
-      <span class="eyebrow">AY 2026-27</span>
-      <h2>The MIC academic calendar.</h2>
-      <p class="lead" style="margin: 0 auto;">Every activity prescribed by the Ministry's Innovation Cell for IIC IIT Bombay this academic year, in one place.</p>
+      <span class="eyebrow">Official Ministry calendar · AY 2026–27</span>
+      <h2>MIC calendar activities.</h2>
+      <p class="lead" style="margin: 0 auto;">Official calendar activities are kept separate from events organised by IIC. Browse the calendar, scoring framework, activity levels and celebration days below.</p>
       <div class="divider" style="margin: 16px auto 0;"></div>
+      <p style="margin-top: var(--s-4);"><a class="btn btn--secondary btn--small" href="assets/docs/IIC-Calendar-2026-27.pdf" target="_blank" rel="noopener noreferrer">Download complete MIC calendar</a></p>
     </div>
 
-    <div class="calendar-card reveal">
-      <div class="calendar-card-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="3" y="4" width="18" height="17" rx="2"/>
-          <line x1="16" y1="2" x2="16" y2="6"/>
-          <line x1="8" y1="2" x2="8" y2="6"/>
-          <line x1="3" y1="10" x2="21" y2="10"/>
-        </svg>
-      </div>
-      <div class="calendar-card-body">
-        <span class="calendar-card-year">AY 2026-27</span>
-        <h3>MIC Academic Calendar</h3>
-        <p>Published by the Ministry's Innovation Cell. Lists every activity IIC IIT Bombay is expected to complete and report this academic year, across the five weightage categories (Calendar Driven 40%, Self Driven 30%, MIC Driven 10%, R&amp;D / Climate Cell 10%, Celebration Day 10%).</p>
-        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a class="btn btn--primary" href="assets/docs/IIC-Calendar-2026-27.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
-          <a class="btn btn--secondary" href="assets/docs/IIC-Calendar-2026-27.pdf" download>Download</a>
-        </div>
-      </div>
+    <div class="mic-tablist" role="tablist" aria-label="MIC academic calendar sections">
+      <button class="mic-tab" type="button" role="tab" id="mic-tab-activities" aria-controls="mic-panel-activities" aria-selected="true" data-mic-tab="activities">Activity Calendar</button>
+      <button class="mic-tab" type="button" role="tab" id="mic-tab-weightage" aria-controls="mic-panel-weightage" aria-selected="false" data-mic-tab="weightage" tabindex="-1">Weightage &amp; Scoring</button>
+      <button class="mic-tab" type="button" role="tab" id="mic-tab-levels" aria-controls="mic-panel-levels" aria-selected="false" data-mic-tab="levels" tabindex="-1">Activity Levels</button>
+      <button class="mic-tab" type="button" role="tab" id="mic-tab-celebrations" aria-controls="mic-panel-celebrations" aria-selected="false" data-mic-tab="celebrations" tabindex="-1">Celebration Days &amp; Contacts</button>
     </div>
 
-    <div class="reveal" style="max-width: 980px; margin: var(--s-7) auto 0;">
-      <object data="assets/docs/IIC-Calendar-2026-27.pdf" type="application/pdf" style="width: 100%; height: 720px; border: 1px solid var(--c-rule); border-radius: var(--r-lg); background: #fff;" aria-label="MIC Academic Calendar 2026-27 PDF preview">
-        <p style="padding: var(--s-5); text-align: center; color: var(--c-muted);">Your browser cannot display the PDF inline. <a href="assets/docs/IIC-Calendar-2026-27.pdf" target="_blank" rel="noopener noreferrer">Click here to open it in a new tab.</a></p>
+    <div class="mic-tab-panel" id="mic-panel-activities" role="tabpanel" aria-labelledby="mic-tab-activities" data-mic-panel="activities">
+      <h3 class="mic-panel-heading">Quarterly activity calendar</h3>
+      <p class="mic-panel-copy">The MIC 9.0 activity calendar for AY 2026–27, covering the four quarters from September 2026 to August 2027.</p>
+      <div class="mic-panel-actions"><a class="btn btn--primary btn--small" href="assets/docs/IIC-Calendar-Activities.pdf" target="_blank" rel="noopener noreferrer">Open activity calendar</a><a class="btn btn--secondary btn--small" href="assets/docs/IIC-Calendar-Activities.pdf" download>Download section</a></div>
+      <object class="mic-pdf-frame" data="assets/docs/IIC-Calendar-Activities.pdf#view=FitH" type="application/pdf" aria-label="MIC quarterly activity calendar, pages 1 to 4">
+        <p class="mic-panel-copy">Your browser cannot preview this PDF. <a href="assets/docs/IIC-Calendar-Activities.pdf" target="_blank" rel="noopener noreferrer">Open the activity calendar.</a></p>
+      </object>
+    </div>
+
+    <div class="mic-tab-panel" id="mic-panel-weightage" role="tabpanel" aria-labelledby="mic-tab-weightage" data-mic-panel="weightage" hidden>
+      <h3 class="mic-panel-heading">Weightage and scoring framework</h3>
+      <p class="mic-panel-copy">The MIC's scoring guidance, recommended activity weights, quarterly minimums and framework highlights.</p>
+      <div class="mic-panel-actions"><a class="btn btn--primary btn--small" href="assets/docs/IIC-Weightage-Framework.pdf" target="_blank" rel="noopener noreferrer">Open weightage framework</a><a class="btn btn--secondary btn--small" href="assets/docs/IIC-Weightage-Framework.pdf" download>Download section</a></div>
+      <object class="mic-pdf-frame" data="assets/docs/IIC-Weightage-Framework.pdf#view=FitH" type="application/pdf" aria-label="MIC weightage and scoring framework, pages 5 to 6">
+        <p class="mic-panel-copy">Your browser cannot preview this PDF. <a href="assets/docs/IIC-Weightage-Framework.pdf" target="_blank" rel="noopener noreferrer">Open the weightage framework.</a></p>
+      </object>
+    </div>
+
+    <div class="mic-tab-panel" id="mic-panel-levels" role="tabpanel" aria-labelledby="mic-tab-levels" data-mic-panel="levels" hidden>
+      <h3 class="mic-panel-heading">Activity levels and formats</h3>
+      <p class="mic-panel-copy">Definitions of activity Levels 1–4, including the event formats and duration ranges used in the MIC framework.</p>
+      <div class="mic-panel-actions"><a class="btn btn--primary btn--small" href="assets/docs/IIC-Activity-Levels.pdf" target="_blank" rel="noopener noreferrer">Open activity levels</a><a class="btn btn--secondary btn--small" href="assets/docs/IIC-Activity-Levels.pdf" download>Download section</a></div>
+      <object class="mic-pdf-frame" data="assets/docs/IIC-Activity-Levels.pdf#view=FitH" type="application/pdf" aria-label="MIC activity level descriptions, page 7">
+        <p class="mic-panel-copy">Your browser cannot preview this PDF. <a href="assets/docs/IIC-Activity-Levels.pdf" target="_blank" rel="noopener noreferrer">Open activity levels.</a></p>
+      </object>
+    </div>
+
+    <div class="mic-tab-panel" id="mic-panel-celebrations" role="tabpanel" aria-labelledby="mic-tab-celebrations" data-mic-panel="celebrations" hidden>
+      <h3 class="mic-panel-heading">Important days and programme contacts</h3>
+      <p class="mic-panel-copy">The celebration-day schedule below follows the official MIC 9.0 calendar. These are official calendar activities, not a claim that IIC organised a separate event on each date.</p>
+      <div class="mic-celebration-list">
+        <div class="mic-celebration-item"><strong>National Entrepreneurship Day</strong><span>9 November 2026 · MIC celebration day</span></div>
+        <div class="mic-celebration-item"><strong>National Pollution Control Day</strong><span>2 December 2026 · MIC celebration day</span></div>
+      </div>
+      <div class="mic-panel-actions"><a class="btn btn--primary btn--small" href="assets/docs/IIC-Celebration-Days-and-Contacts.pdf" target="_blank" rel="noopener noreferrer">Open celebration days &amp; contacts</a><a class="btn btn--secondary btn--small" href="assets/docs/IIC-Celebration-Days-and-Contacts.pdf" download>Download section</a></div>
+      <object class="mic-pdf-frame" data="assets/docs/IIC-Celebration-Days-and-Contacts.pdf#view=FitH" type="application/pdf" aria-label="MIC important day celebration activities and programme contacts, pages 8 to 10">
+        <p class="mic-panel-copy">Your browser cannot preview this PDF. <a href="assets/docs/IIC-Celebration-Days-and-Contacts.pdf" target="_blank" rel="noopener noreferrer">Open celebration days and contacts.</a></p>
       </object>
     </div>
   </div>
@@ -222,7 +325,10 @@
           <a href="https://www.iitb.ac.in/" class="iitb-logo-link footer-iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
             <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
           </a>
-          <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+          <img src="assets/img/IIC-mark-transparent.png" alt="IIC symbol" class="brand-logo">
+          <a href="https://www.dsse.iitb.ac.in/" class="footer-dsse-logo-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/DSSE-logo-white.webp" alt="DSSE logo" class="dsse-logo">
+          </a>
           <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
         </div>
         <p>Institution's Innovation Council at IIT Bombay. Established under the Ministry of Education, Government of India.</p>
@@ -247,6 +353,7 @@
           <li><a href="initiatives.html">Initiatives</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="ecosystem.html">Innovation Ecosystem</a></li>
+          <li><a href="collaborate.html">Partner With Us</a></li>
         </ul>
       </div>
 
@@ -273,5 +380,90 @@
 </footer>
 
 <script src="assets/js/main.js" defer></script>
+
+<script>
+(function () {
+  // Use IIT Bombay's local timezone so the transition happens after 16 January in India.
+  function indiaDateKey(date) {
+    const parts = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).formatToParts(date);
+    const values = {};
+    parts.forEach(function (part) {
+      if (part.type !== 'literal') values[part.type] = part.value;
+    });
+    return values.year + '-' + values.month + '-' + values.day;
+  }
+
+  // After 16 January 2027, move all remaining upcoming listings into IIC Events.
+  // Know Your Prof has no announced date, so it is moved with this batch without assigning it a date.
+  const upcomingSection = document.querySelector('[data-upcoming-events]');
+  const upcomingList = document.querySelector('[data-upcoming-event-list]');
+  const iicList = document.querySelector('[data-iic-event-list]');
+  if (upcomingSection && upcomingList && iicList) {
+    const transitionAfter = upcomingSection.getAttribute('data-transition-after') || '2027-01-16';
+    if (indiaDateKey(new Date()) > transitionAfter) {
+      Array.from(upcomingList.querySelectorAll('[data-upcoming-event]')).forEach(function (eventRow) {
+        const category = eventRow.querySelector('.event-category');
+        if (category) category.textContent = 'IIC event';
+        eventRow.removeAttribute('data-upcoming-event');
+        iicList.appendChild(eventRow);
+      });
+      upcomingSection.remove();
+    }
+  }
+
+  // Show the monthly section only when a confirmed future event falls later in this month.
+  const monthSection = document.querySelector('[data-happening-month]');
+  const monthList = document.querySelector('[data-month-event-list]');
+  if (monthSection && monthList) {
+    const now = new Date();
+    const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
+    const monthEnd = new Date(now.getFullYear(), now.getMonth() + 1, 0, 23, 59, 59, 999);
+    const datedEvents = Array.from(monthList.querySelectorAll('[data-event-date]'));
+    const visibleEvents = datedEvents.filter(function (event) {
+      const parts = (event.getAttribute('data-event-date') || '').split('-').map(Number);
+      if (parts.length !== 3 || parts.some(Number.isNaN)) return false;
+      const eventDate = new Date(parts[0], parts[1] - 1, parts[2]);
+      return eventDate >= now && eventDate >= monthStart && eventDate <= monthEnd;
+    });
+    monthSection.hidden = visibleEvents.length === 0;
+    visibleEvents.forEach(function (event) { event.hidden = false; });
+    datedEvents.filter(function (event) { return visibleEvents.indexOf(event) === -1; })
+      .forEach(function (event) { event.hidden = true; });
+  }
+
+  // Accessible four-section MIC calendar tabs.
+  const tabButtons = Array.from(document.querySelectorAll('[data-mic-tab]'));
+  const tabPanels = Array.from(document.querySelectorAll('[data-mic-panel]'));
+  function activateTab(name, focusButton) {
+    tabButtons.forEach(function (button) {
+      const active = button.getAttribute('data-mic-tab') === name;
+      button.setAttribute('aria-selected', active ? 'true' : 'false');
+      button.tabIndex = active ? 0 : -1;
+      if (active && focusButton) button.focus();
+    });
+    tabPanels.forEach(function (panel) {
+      panel.hidden = panel.getAttribute('data-mic-panel') !== name;
+    });
+  }
+  tabButtons.forEach(function (button, index) {
+    button.addEventListener('click', function () {
+      activateTab(button.getAttribute('data-mic-tab'), false);
+    });
+    button.addEventListener('keydown', function (event) {
+      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+      event.preventDefault();
+      let nextIndex = index;
+      if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabButtons.length;
+      if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabButtons.length) % tabButtons.length;
+      if (event.key === 'Home') nextIndex = 0;
+      if (event.key === 'End') nextIndex = tabButtons.length - 1;
+      activateTab(tabButtons[nextIndex].getAttribute('data-mic-tab'), true);
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

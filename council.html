@@ -16,26 +16,32 @@
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
     <div class="brand-group">
-      <a href="index.html" class="brand brand--mark" aria-label="Institution's Innovation Council, IIT Bombay home">
-        <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+      <a href="index.html" class="brand brand--mark header-iic-link" aria-label="Institution's Innovation Council, IIT Bombay home" title="IIC IIT Bombay">
+        <img src="assets/img/IIC-Institutional-Logo.png" alt="Institution's Innovation Council — Ministry of Education Initiative" class="header-iic-logo">
       </a>
-
-      <a href="https://www.iitb.ac.in/" class="iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.iitb.ac.in/" class="iitb-logo-link header-iitb-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
         <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
       </a>
-
-      <a href="index.html" class="brand brand--word" tabindex="-1" aria-hidden="true">
-        <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
+      <a href="https://www.dsse.iitb.ac.in/" class="dsse-logo-link header-dsse-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+        <img src="assets/img/DSSE-logo.webp" alt="DSSE logo" class="dsse-logo">
       </a>
+      <span class="brand brand--word brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
     </div>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="council.html">Council</a></li>
+      <li class="nav-dropdown">
+        <a href="council.html" aria-haspopup="true">Council</a>
+        <ul class="nav-submenu">
+          <li><a href="council.html#faculty-council">Faculty</a></li>
+          <li><a href="council.html#student-council">Student</a></li>
+        </ul>
+      </li>
       <li><a href="initiatives.html">Initiatives</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="ecosystem.html">Ecosystem</a></li>
       <li><a href="resources.html">Resources</a></li>
+      <li><a href="collaborate.html">Partner With Us</a></li>
       </ul>
     <div class="nav-cta">
       <a href="help.html" class="btn btn--primary btn--small">Get Help</a>
@@ -62,7 +68,7 @@
   If a photo is missing, delete that card's <img> line and put the
   member's initials inside the <div class="council-avatar"> instead.
 -->
-<section class="section">
+<section class="section" id="faculty-council">
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
       <h2>The Faculty Council.</h2>
@@ -289,7 +295,7 @@
   If a photo is not yet available, delete the whole <img> line from that card
   and the gradient circle with the member's initials shows instead.
 -->
-<section class="section section--soft">
+<section class="section section--soft" id="student-council">
   <div class="container">
     <div class="center reveal" style="margin-bottom: var(--s-7);">
       <h2>The Student Council 2026-27.</h2>
@@ -394,14 +400,6 @@
         <p class="council-role">Projects Coordinator</p>
       </article>
 
-      <article class="council-member reveal">
-        <div class="council-avatar">
-          <img src="assets/img/council/payal.jpg" alt="Payal">
-        </div>
-        <span class="council-role-pill council-role-pill--blue">Media</span>
-        <h3 class="council-name">Payal</h3>
-        <p class="council-role">Media Coordinator</p>
-      </article>
 
       <article class="council-member reveal">
         <div class="council-avatar">
@@ -457,12 +455,6 @@
         <p class="council-role">PG Coordinator</p>
       </article>
 
-      <article class="council-member reveal">
-        <div class="council-avatar" aria-hidden="true">TJ</div>
-        <span class="council-role-pill council-role-pill--ghost">Volunteer</span>
-        <h3 class="council-name">Tushaar Anoop Jhamtani</h3>
-        <p class="council-role">Volunteer</p>
-      </article>
 
       <article class="council-member reveal">
         <div class="council-avatar" aria-hidden="true">SB</div>
@@ -611,7 +603,10 @@
           <a href="https://www.iitb.ac.in/" class="iitb-logo-link footer-iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
             <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
           </a>
-          <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+          <img src="assets/img/IIC-mark-transparent.png" alt="IIC symbol" class="brand-logo">
+          <a href="https://www.dsse.iitb.ac.in/" class="footer-dsse-logo-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/DSSE-logo-white.webp" alt="DSSE logo" class="dsse-logo">
+          </a>
           <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
         </div>
         <p>Institution's Innovation Council at IIT Bombay. Established under the Ministry of Education, Government of India.</p>
@@ -636,6 +631,7 @@
           <li><a href="initiatives.html">Initiatives</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="ecosystem.html">Innovation Ecosystem</a></li>
+          <li><a href="collaborate.html">Partner With Us</a></li>
         </ul>
       </div>
 

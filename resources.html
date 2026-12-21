@@ -142,8 +142,8 @@
 }
 
 .resource-results{
-  /* Keep the results aligned with the site's standard container gutter. */
-  padding:30px var(--s-5) 70px;
+  /* Keep the same side gutters as the rest of the site. */
+  padding:34px 30px 76px;
 }
 
 .resource-summary{
@@ -156,7 +156,7 @@
 
 .resource-summary strong{
   font-family:Georgia,"Times New Roman",serif;
-  font-size:22px;
+  font-size:25px;
   color:var(--c-navy);
 }
 
@@ -166,16 +166,16 @@
 }
 
 .resource-location{
-  margin:34px 0 42px;
+  margin:42px 0 56px;
 }
 
 .resource-location-header{
   display:flex;
   align-items:baseline;
-  gap:12px;
-  padding-bottom:12px;
+  gap:14px;
+  padding-bottom:16px;
   border-bottom:2px solid var(--c-navy);
-  margin-bottom:24px;
+  margin-bottom:28px;
 }
 
 .resource-location-letter{
@@ -195,6 +195,7 @@
   margin:0;
   font-family:Georgia,"Times New Roman",serif;
   color:var(--c-navy);
+  font-size:27px;
 }
 
 .resource-location-header p{
@@ -204,7 +205,7 @@
 }
 
 .resource-category{
-  margin:0 0 28px;
+  margin:0 0 36px;
 }
 
 .resource-category-header{
@@ -223,7 +224,7 @@
 
 .resource-category-header h3{
   margin:0;
-  font-size:16px;
+  font-size:18px;
   color:var(--c-ink);
 }
 
@@ -242,14 +243,14 @@
 .resource-cards{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:14px;
+  gap:18px;
 }
 
 .resource-card{
   display:flex;
   flex-direction:column;
-  min-height:190px;
-  padding:18px;
+  min-height:220px;
+  padding:22px;
   border:1px solid var(--c-rule);
   border-top:4px solid var(--cat-color);
   border-radius:10px;
@@ -274,16 +275,16 @@
 .resource-card h4{
   margin:7px 0 8px;
   font-family:Georgia,"Times New Roman",serif;
-  font-size:18px;
-  line-height:1.25;
+  font-size:20px;
+  line-height:1.3;
   color:var(--c-navy);
 }
 
 .resource-card p{
   margin:0;
   color:var(--c-ink-soft);
-  font-size:13px;
-  line-height:1.55;
+  font-size:15px;
+  line-height:1.65;
 }
 
 .resource-card-meta{
@@ -298,7 +299,7 @@
   border-radius:999px;
   background:var(--c-soft);
   color:var(--c-muted);
-  font-size:10px;
+  font-size:11px;
   font-weight:700;
 }
 
@@ -313,11 +314,11 @@
 .resource-link{
   display:inline-flex;
   align-items:center;
-  padding:7px 10px;
+  padding:8px 12px;
   border-radius:7px;
   background:var(--c-navy);
   color:#fff!important;
-  font-size:11px;
+  font-size:12px;
   font-weight:800;
   text-decoration:none!important;
 }
@@ -445,26 +446,32 @@
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
     <div class="brand-group">
-      <a href="index.html" class="brand brand--mark" aria-label="Institution's Innovation Council, IIT Bombay home">
-        <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+      <a href="index.html" class="brand brand--mark header-iic-link" aria-label="Institution's Innovation Council, IIT Bombay home" title="IIC IIT Bombay">
+        <img src="assets/img/IIC-Institutional-Logo.png" alt="Institution's Innovation Council — Ministry of Education Initiative" class="header-iic-logo">
       </a>
-
-      <a href="https://www.iitb.ac.in/" class="iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.iitb.ac.in/" class="iitb-logo-link header-iitb-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
         <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
       </a>
-
-      <a href="index.html" class="brand brand--word" tabindex="-1" aria-hidden="true">
-        <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
+      <a href="https://www.dsse.iitb.ac.in/" class="dsse-logo-link header-dsse-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+        <img src="assets/img/DSSE-logo.webp" alt="DSSE logo" class="dsse-logo">
       </a>
+      <span class="brand brand--word brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
     </div>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="council.html">Council</a></li>
+      <li class="nav-dropdown">
+        <a href="council.html" aria-haspopup="true">Council</a>
+        <ul class="nav-submenu">
+          <li><a href="council.html#faculty-council">Faculty</a></li>
+          <li><a href="council.html#student-council">Student</a></li>
+        </ul>
+      </li>
       <li><a href="initiatives.html">Initiatives</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="ecosystem.html">Ecosystem</a></li>
       <li><a href="resources.html">Resources</a></li>
+      <li><a href="collaborate.html">Partner With Us</a></li>
       </ul>
     <div class="nav-cta">
       <a href="help.html" class="btn btn--primary btn--small">Get Help</a>
@@ -520,7 +527,7 @@
 
   <div class="container resource-results">
     <div class="resource-summary">
-      <strong id="resourceCount">38 resources</strong>
+      <strong id="resourceCount">39 resources</strong>
       <span>Links and resource names sourced from the IIC Resource Vault spreadsheet.</span>
     </div>
     <div id="resourceResults"></div>
@@ -536,7 +543,10 @@
           <a href="https://www.iitb.ac.in/" class="iitb-logo-link footer-iitb-logo-link" aria-label="IIT Bombay website" title="IIT Bombay" target="_blank" rel="noopener noreferrer">
             <img src="https://akm-img-a-in.tosshub.com/sites/resources/campus/prod/img/logo/2023/6/logo842016049298.png" alt="IIT Bombay logo" class="iitb-logo">
           </a>
-          <img src="assets/img/IIC-Institutional-Logo.png" alt="" class="brand-logo">
+          <img src="assets/img/IIC-mark-transparent.png" alt="IIC symbol" class="brand-logo">
+          <a href="https://www.dsse.iitb.ac.in/" class="footer-dsse-logo-link" aria-label="Desai Sethi School of Entrepreneurship website" title="DSSE" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/DSSE-logo-white.webp" alt="DSSE logo" class="dsse-logo">
+          </a>
           <span class="brand-text">INSTITUTION'S INNOVATION COUNCIL<small>IIT BOMBAY</small></span>
         </div>
         <p>Institution's Innovation Council at IIT Bombay. Established under the Ministry of Education, Government of India.</p>
@@ -561,6 +571,7 @@
           <li><a href="initiatives.html">Initiatives</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="ecosystem.html">Innovation Ecosystem</a></li>
+          <li><a href="collaborate.html">Partner With Us</a></li>
         </ul>
       </div>
 
@@ -594,6 +605,7 @@ const CATS = {
   "Funding & Grants": { color: "#0A6E52", short: "Funding" },
   "Competitions": { color: "#A81F1A", short: "Competitions" },
   "Incubators / Accelerators": { color: "#2D4EC8", short: "Incubators" },
+  "Education": { color: "#0B746E", short: "Education" },
   "Mentorship / Community / Fellowship": { color: "#6B2C82", short: "Mentorship" },
   "Prototyping Facilities": { color: "#8A6205", short: "Prototyping" },
   "IP & Legal": { color: "#0B6E82", short: "IP & Legal" },
@@ -606,6 +618,7 @@ const CATEGORY_ORDER = [
   "Funding & Grants",
   "Competitions",
   "Incubators / Accelerators",
+  "Education",
   "Mentorship / Community / Fellowship",
   "Prototyping Facilities",
   "IP & Legal",
@@ -615,7 +628,7 @@ const CATEGORY_ORDER = [
 ];
 
 /* ====================== RESOURCE DATA ====================== */
-const RESOURCES = [{"loc":"inside","cat":"Funding & Grants","code":"SINE·A","name":"SINE - Apply (Incubation + Seed support)","desc":"Application portal for incubation at SINE. Incubated startups gain access to seed funding schemes (e.g., government SISFS routed via SINE) and incubator infrastructure.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.sineiitb.org/apply","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Competitions","code":"EUR","name":"Eureka! - E-Cell Business Model Competition","desc":"Asia's largest business model competition, offering mentorship, funding exposure, and investor access for early-stage startup ideas. Open to participants beyond IIT Bombay.","stage":"Idea","stages":["idea"],"url":"https://www.ecell.in/eureka/","email":"eureka26@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Competitions","code":"ECI","name":"E-Cell Initiatives","desc":"A rolling calendar of E-Cell competitions and initiatives beyond Eureka!, covering various stages and formats through the year.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.ecell.in/initiatives","email":"support@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"SINE","name":"SINE - Incubator","desc":"IIT Bombay's technology business incubator, offering office space, mentorship, seed-fund access, and an investor network for tech startups (especially IITB-affiliated founders).","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.sineiitb.org/","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"SINE·P","name":"SINE - Programs","desc":"Structured incubation programs and cohorts run by SINE, tailored to different startup stages.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.sineiitb.org/programs","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"ASP","name":"ASPIRE - IIT Bombay Research Park","desc":"An industry R&D co-location park that lets startups and companies set up R&D units alongside IIT Bombay for deep research collaboration.","stage":"Growth & scale","stages":["growth"],"url":"https://iitbresearchpark.com/","phone":"91 (22) 2576 4000","email":"marcom.team@iitbresearchpark.com","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"IDEAS","name":"DSSE - IDEAS Pre-Incubation / WiE Mentoring","desc":"A pre-incubation and mentoring program, including a Women in Entrepreneurship (WiE) track, for early-stage student ideas.","stage":"Idea","stages":["idea"],"url":"https://www.dsse.iitb.ac.in/mentoring","phone":"91 22-25765381","email":"office.dsse@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"GRW","name":"IITB-Groww INV.ENT","desc":"An innovation and entrepreneurship program run jointly with the Groww Foundation.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.growwfoundationiitb.org/","email":"invdotent@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ECELL","name":"E-Cell","desc":"The Entrepreneurship Cell of IIT Bombay, running Eureka! and E-Summit, and offering a broader founder community, mentor network, and year-round events.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.ecell.in/","email":"support@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ITC","name":"Institute Technical Council (ITC)","desc":"The umbrella body for IIT Bombay's technical clubs and activities - useful for finding technical co-founders and collaborators.","stage":"Idea → Prototype","stages":["idea","prototype"],"url":"https://tech-iitb.org/","ver":"19 August 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ACR","name":"Dean ACR / Alumni & Corporate Relations","desc":"The Institute's alumni network and corporate relations office, useful for mentor and investor introductions through alumni.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://acr.iitbombay.org/","email":"dean.acr.office@iitbombay.org","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"DSSE","name":"DSSE - Desai Sethi School of Entrepreneurship","desc":"An overview of the various prototyping and entrepreneurship-support facilities housed at DSSE.","stage":"Prototype","stages":["prototype"],"url":"https://www.dsse.iitb.ac.in/about#facilities","phone":"91 22-25765381","email":"office.dsse@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"MKR","name":"IIT Bombay Makerspace","desc":"Microfactories equipped with 3D printers, laser cutters, and other prototyping tools; runs the MS101 course and thematic labs in robotics, bioengineering, and design.","stage":"Prototype","stages":["prototype"],"url":"https://makerspace.iitb.ac.in/home","phone":"Internal extension 6532 / 6540","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"TL","name":"Tinkerers' Laboratory","desc":"A 24/7 student-run prototyping lab (established 2014) with mechanical, electrical, and electronics tools. Has supported 400+ projects and 10+ startups to date.","stage":"Prototype","stages":["prototype"],"url":"https://itc.gymkhana.iitb.ac.in/TL/","email":"tinkererslaboratory@gmail.com","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"IDC","name":"IDC School of Design","desc":"A rapid-prototyping cell, material library, and product development cell, alongside formal design education.","stage":"Prototype","stages":["prototype"],"url":"https://www.idc.iitb.ac.in/","phone":"091-022-2576 7801 / 7802 / 7803","email":"office.idc@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"SAIF","name":"Central Instruments & Facilities (SAIF/CRNTS)","desc":"Open-access analytical instruments - including FEG-SEM, HR-TEM, NMR, LC-MS, and spectroscopy/chromatography equipment - available to academic and industrial users, including startups.","stage":"Prototype → Growth","stages":["prototype","growth"],"url":"https://instruments.iitb.ac.in/","email":"office.saif@iitb.ac.in"},{"loc":"inside","cat":"IP & Legal","code":"TECH","name":"IRCC - Technologies Available for Licensing","desc":"A catalogue of IIT Bombay patents and technologies (across energy, healthcare, and manufacturing) available for licensing, for founders looking to build a startup on existing IITB IP.","stage":"Idea","stages":["idea"],"url":"https://rnd.iitb.ac.in/technology_innovation_landing_page","phone":"022 2576 7024","email":"ipr@ircc.iitb.ac.in"},{"loc":"inside","cat":"Other Institutional Support","code":"RND","name":"IRCC - Research & Development","desc":"The central research and development portal for IIT Bombay - sponsored and consultancy research routed through faculty PIs.","stage":"Idea","stages":["idea"],"url":"https://rnd.iitb.ac.in/","phone":"022 2576 7039","email":"dean.rnd.office@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Other Institutional Support","code":"DIV","name":"IIT Bombay - Divisions & Centres","desc":"Central directory of all IIT Bombay departments, research work, and centres of excellence - useful for finding potential research/technical collaborators.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.iitb.ac.in/divisions","ver":"19 August 2026"},{"loc":"inside","cat":"Other Institutional Support","code":"NXT","name":"E-Cell NextCo","desc":"A platform for startup founders to find co-founders.","stage":"Idea","stages":["idea"],"url":"https://www.ecell.in/nextco/","email":"nextco@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Other Institutional Support","code":"FCF","name":"E-Cell FinCoF","desc":"A platform to find interns, freelancers, and co-founders.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.ecell.in/fincof/","email":"fincof@ecell.in"},{"loc":"outside","cat":"Funding & Grants","code":"SISFS","name":"Startup India Seed Fund Scheme (SISFS)","desc":"Sector-agnostic seed funding for DPIIT-recognised startups incorporated ≤2 years, routed via empanelled incubators. Grant for PoC/prototype + convertible-debt tranche for market entry.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://seedfund.startupindia.gov.in/","ver":"19 August 2026"},{"loc":"outside","cat":"Funding & Grants","code":"BIG","name":"BIRAC - Biotechnology Ignition Grant (BIG)","desc":"Flagship early-stage biotech grant for researchers/startups (incl. student founders) to take an idea to proof-of-concept; must be incubated or have functional in-house R&D lab.","stage":"Idea → Prototype","stages":["idea","prototype"],"url":"https://birac.nic.in/big.php","phone":"91-11-49968888 / +91-11-49968830","email":"birac.dbt@nic.in","ver":"19 August 2026"},{"loc":"outside","cat":"Funding & Grants","code":"AIM","name":"Atal Innovation Mission - AIC / ACIC / ANIC grants","desc":"Grant-in-aid to set up/scale incubation centres (not paid directly to individual startups, but AIC-incubated startups get funding access, mentorship & infra).","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://aim.gov.in/","email":"md-aim@gov.in","ver":"19 August 2026"},{"loc":"outside","cat":"Competitions","code":"SIH","name":"Smart India Hackathon (SIH)","desc":"India's largest national hackathon; student teams solve real problem statements from govt depts/PSUs/industry across 17+ themes.","stage":"Idea","stages":["idea"],"url":"https://sih.gov.in/","phone":"011 29581222","email":"sih@aicte-india.org","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"AIC","name":"Atal Incubation Centres (AICs)","desc":"Network of 100+ incubators across India (universities, corporates) offering mentorship, infra, seed-funding access, investor connects across sectors.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://aim.gov.in/","email":"md-aim@gov.in","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"THUB","name":"T-Hub","desc":"T-Hub is the World's largest home for Startups, democratizing access for 10000+ startups.","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.t-hub.co/","email":"contact@t-hub.co","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"MHS","name":"MHStart","desc":"Maharashtra Hub helps build your startup and gives support by grants, network, and resources","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.mhstart.com/","phone":"91 9876543210","email":"build@mhstart.com","ver":"19 August 2026","warn":"Phone number in the source sheet looks like a placeholder - verify before sharing."},{"loc":"outside","cat":"Incubators / Accelerators","code":"NAT","name":"T-Hub, CIIE.CO, Villgro, NSRCEL, etc. (other national incubators)","desc":"Well-known India incubators/accelerators outside IITB offering cohort-based acceleration, mentorship and seed capital across sectors (deep-tech, social impact, climate).","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.startupindia.gov.in/","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Mentorship / Community / Fellowship","code":"STIN","name":"Startup India Hub / Mentorship programs","desc":"National startup portal offering DPIIT recognition, mentor connect, learning resources and scheme navigation for all Indian startups.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.startupindia.gov.in/","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Prototyping Facilities","code":"STPI","name":"STPI Centres of Entrepreneurship / Maker labs","desc":"Govt-run tech incubation and prototyping/maker infrastructure (hardware, IoT, AI labs) across Indian cities.","stage":"Prototype","stages":["prototype"],"url":"https://www.stpi.in/","phone":"91-11-24628081","email":"webinfomgr@stpi.in","ver":"19 August 2026"},{"loc":"outside","cat":"IP & Legal","code":"SIPP","name":"Scheme for Startups Intellectual Property Protection (SIPP)","desc":"Govt-funded IP facilitators help DPIIT-recognised startups file patents/trademarks/designs; 80% patent fee rebate, 50% trademark fee rebate, fast-track examination.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.startupindia.gov.in/content/sih/en/intellectual-property-rights.html","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Startup Ideas","code":"RZP","name":"Razorpay - Fix My Itch","desc":"INDIA'S WISHLIST FOR FOUNDERS TO SOLVE","url":"https://razorpay.com/m/fix-my-itch/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"YC","name":"Y Combinator - Requests for Startups","desc":"Problems which yc combinators wants founders to solve","url":"https://www.ycombinator.com/rfs","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"RDT","name":"r/SomebodyMakeThis","desc":"a community where people problems which are not yet solved","url":"https://www.reddit.com/r/SomebodyMakeThis/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"PSI","name":"ProblemSight","desc":"a website which lists existing problems and pain points","url":"https://problemsight.com/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Evaluators","code":"EQD","name":"Equidam","desc":"free startup evaluator which benchmarks your startup against existing startups","url":"https://www.equidam.com/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Evaluators","code":"HKI","name":"HackIndia - AI Startup Validator","desc":"free ai startup evaluator","url":"https://hackindia.org/career-guide/ai-startup-validator","ver":"19 August 2026","stages":[]}];
+const RESOURCES = [{"loc":"inside","cat":"Funding & Grants","code":"SINE·A","name":"SINE — Startup Incubation Registration","desc":"Register your startup through SINE’s Incubation Management System (SIMS), then submit the detailed incubation application. Registration is the first step; admission and support depend on SINE’s review and the applicable programme criteria.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://sims.inc.sineiitb.org/incubation-registration-form/new","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Competitions","code":"ECI","name":"E-Cell — Year-Round Entrepreneurship Events & Programmes","desc":"A rolling set of E-Cell competitions, events and initiatives that provide entrepreneurship exposure and engagement opportunities through the year.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.ecell.in/initiatives","email":"support@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Competitions","code":"EUR","name":"Eureka! - E-Cell Business Model Competition","desc":"Asia's largest business model competition, offering mentorship, funding exposure, and investor access for early-stage startup ideas. Open to participants beyond IIT Bombay.","stage":"Idea","stages":["idea"],"url":"https://www.ecell.in/eureka/","email":"eureka26@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"ASP","name":"ASPIRE - IIT Bombay Research Park","desc":"An industry R&D co-location park that lets startups and companies set up R&D units alongside IIT Bombay for deep research collaboration.","stage":"Growth & scale","stages":["growth"],"url":"https://iitbresearchpark.com/","phone":"91 (22) 2576 4000","email":"marcom.team@iitbresearchpark.com","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"GRW","name":"Groww Foundation × IIT Bombay — Innovation & Entrepreneurship Programme","desc":"An innovation and entrepreneurship program run jointly with the Groww Foundation.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.growwfoundationiitb.org/","email":"invdotent@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"SINE·P","name":"SINE — Startup Programmes & Accelerators","desc":"Explore programme-specific pathways run by SINE, including DST NIDHI-PRAYAS support for early prototypes, Titanium for commercialising IIT Bombay intellectual property, and SINE ACE for deep-tech acceleration. Eligibility, timelines and support vary by programme; check each current call before applying.","stage":"Idea → Growth","stages":["idea","prototype","early","growth"],"url":"https://www.sineiitb.org/programs","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Incubators / Accelerators","code":"SINE","name":"SINE — Technology Startup Incubator at IIT Bombay","desc":"IIT Bombay’s technology business incubator provides start-to-scale support for technology-based ventures. Support can include incubation infrastructure, prototyping resources, mentoring, funding opportunities, professional services and connections across the IIT Bombay and industry ecosystem. Specific facilities and funding are subject to eligibility and selection.","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.sineiitb.org/","phone":"022 2576 7016","email":"sine@sineiitb.org","ver":"19 August 2026"},{"loc":"inside","cat":"Education","code":"DSSE-EDU","name":"DSSE — Entrepreneurship Education & Academic Programmes","desc":"The Desai Sethi School of Entrepreneurship offers IIT Bombay students academic pathways in innovation and entrepreneurship, including elective courses, an Entrepreneurship Minor and a PhD programme, alongside online learning and short-term workshops.","stage":"All stages","stages":["idea","prototype","early","growth"],"url":"https://www.dsse.iitb.ac.in/academics","phone":"91 22 2576 5381 / 5382","email":"office.dsse@iitb.ac.in","ver":"21 December 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ECELL","name":"E-Cell","desc":"The Entrepreneurship Cell of IIT Bombay, running Eureka! and E-Summit, and offering a broader founder community, mentor network, and year-round events.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.ecell.in/","email":"support@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ACR","name":"IIT Bombay — Alumni & Corporate Relations (ACR)","desc":"The Institute's alumni network and corporate relations office, useful for mentor and investor introductions through alumni.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://acr.iitbombay.org/","email":"dean.acr.office@iitbombay.org","ver":"19 August 2026"},{"loc":"inside","cat":"Mentorship / Community / Fellowship","code":"ITC","name":"Institute Technical Council (ITC)","desc":"The umbrella body for IIT Bombay's technical clubs and activities - useful for finding technical co-founders and collaborators.","stage":"Idea → Prototype","stages":["idea","prototype"],"url":"https://tech-iitb.org/","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"SAIF","name":"Central Instruments & Facilities (SAIF/CRNTS)","desc":"Open-access analytical instruments - including FEG-SEM, HR-TEM, NMR, LC-MS, and spectroscopy/chromatography equipment - available to academic and industrial users, including startups.","stage":"Prototype → Growth","stages":["prototype","growth"],"url":"https://instruments.iitb.ac.in/","email":"office.saif@iitb.ac.in"},{"loc":"inside","cat":"Prototyping Facilities","code":"IDC","name":"IDC School of Design","desc":"A rapid-prototyping cell, material library, and product development cell, alongside formal design education.","stage":"Prototype","stages":["prototype"],"url":"https://www.idc.iitb.ac.in/","phone":"091-022-2576 7801 / 7802 / 7803","email":"office.idc@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"MKR","name":"IIT Bombay Makerspace","desc":"Microfactories equipped with 3D printers, laser cutters, and other prototyping tools; runs the MS101 course and thematic labs in robotics, bioengineering, and design.","stage":"Prototype","stages":["prototype"],"url":"https://makerspace.iitb.ac.in/home","phone":"Internal extension 6532 / 6540","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"POC","name":"POC Lab, DSSE","desc":"DSSE’s proof-of-concept lab, located on the ground floor of IDC School of Design, supports prototype fabrication with hand and power tools, digital and screen printing, CNC machines, laser cutting, 3D printers, and metal- and woodworking equipment. Access is provided according to project needs and facility availability.","stage":"Prototype","stages":["prototype"],"url":"https://www.dsse.iitb.ac.in/about#facilities","phone":"91 22-25765381","email":"office.dsse@iitb.ac.in","ver":"19 August 2026"},{"loc":"inside","cat":"Prototyping Facilities","code":"TL","name":"Tinkerers' Laboratory","desc":"A 24/7 student-run prototyping lab (established 2014) with mechanical, electrical, and electronics tools. Has supported 400+ projects and 10+ startups to date.","stage":"Prototype","stages":["prototype"],"url":"https://itc.gymkhana.iitb.ac.in/TL/","email":"tinkererslaboratory@gmail.com","ver":"19 August 2026"},{"loc":"inside","cat":"IP & Legal","code":"TECH","name":"IRCC - Technologies Available for Licensing","desc":"A catalogue of IIT Bombay patents and technologies (across energy, healthcare, and manufacturing) available for licensing, for founders looking to build a startup on existing IITB IP.","stage":"Idea","stages":["idea"],"url":"https://rnd.iitb.ac.in/technology_innovation_landing_page","phone":"022 2576 7024","email":"ipr@ircc.iitb.ac.in"},{"loc":"inside","cat":"Other Institutional Support","code":"FCF","name":"E-Cell FinCoF","desc":"A platform to find interns, freelancers, and co-founders.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.ecell.in/fincof/","email":"fincof@ecell.in"},{"loc":"inside","cat":"Other Institutional Support","code":"NXT","name":"E-Cell NextCo","desc":"A platform for startup founders to find co-founders.","stage":"Idea","stages":["idea"],"url":"https://www.ecell.in/nextco/","email":"nextco@ecell.in","ver":"19 August 2026"},{"loc":"inside","cat":"Other Institutional Support","code":"DIV","name":"IIT Bombay - Divisions & Centres","desc":"Central directory of all IIT Bombay departments, research work, and centres of excellence - useful for finding potential research/technical collaborators.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.iitb.ac.in/divisions","ver":"19 August 2026"},{"loc":"inside","cat":"Other Institutional Support","code":"RND","name":"IRCC - Research & Development","desc":"The central research and development portal for IIT Bombay - sponsored and consultancy research routed through faculty PIs.","stage":"Idea","stages":["idea"],"url":"https://rnd.iitb.ac.in/","phone":"022 2576 7039","email":"dean.rnd.office@iitb.ac.in","ver":"19 August 2026"},{"loc":"outside","cat":"Funding & Grants","code":"AIM","name":"Atal Innovation Mission - AIC / ACIC / ANIC grants","desc":"Grant-in-aid to set up/scale incubation centres (not paid directly to individual startups, but AIC-incubated startups get funding access, mentorship & infra).","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://aim.gov.in/","email":"md-aim@gov.in","ver":"19 August 2026"},{"loc":"outside","cat":"Funding & Grants","code":"BIG","name":"BIRAC - Biotechnology Ignition Grant (BIG)","desc":"Flagship early-stage biotech grant for researchers/startups (incl. student founders) to take an idea to proof-of-concept; must be incubated or have functional in-house R&D lab.","stage":"Idea → Prototype","stages":["idea","prototype"],"url":"https://birac.nic.in/big.php","phone":"91-11-49968888 / +91-11-49968830","email":"birac.dbt@nic.in","ver":"19 August 2026"},{"loc":"outside","cat":"Funding & Grants","code":"SISFS","name":"Startup India Seed Fund Scheme (SISFS)","desc":"Sector-agnostic seed funding for DPIIT-recognised startups incorporated ≤2 years, routed via empanelled incubators. Grant for PoC/prototype + convertible-debt tranche for market entry.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://seedfund.startupindia.gov.in/","ver":"19 August 2026"},{"loc":"outside","cat":"Competitions","code":"HULT","name":"Hult Prize — Global Student Startup Competition","desc":"A global student entrepreneurship competition that challenges teams to build for-profit startups addressing at least one UN Sustainable Development Goal. Participants develop and pitch their ventures through the competition stages, with mentorship and a chance to compete for USD 1 million in seed funding.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.hultprize.org/how-it-works","ver":"21 December 2026"},{"loc":"outside","cat":"Competitions","code":"SIH","name":"Smart India Hackathon (SIH) — National Student Innovation Challenge","desc":"A nationwide hackathon where student teams develop solutions to problem statements shared by ministries, government departments, public-sector organisations and industry partners. The challenge gives students a structured route to take ideas from an internal hackathon towards national-level evaluation.","stage":"Idea","stages":["idea"],"url":"https://sih.gov.in/","phone":"011 29581222","email":"sih@aicte-india.org","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"AIC","name":"Atal Incubation Centres (AICs)","desc":"Network of 100+ incubators across India (universities, corporates) offering mentorship, infra, seed-funding access, investor connects across sectors.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://aim.gov.in/","email":"md-aim@gov.in","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"MHS","name":"MHStart","desc":"Maharashtra Hub helps build your startup and gives support by grants, network, and resources","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.mhstart.com/","phone":"91 9876543210","email":"build@mhstart.com","ver":"19 August 2026","warn":"Phone number in the source sheet looks like a placeholder - verify before sharing."},{"loc":"outside","cat":"Incubators / Accelerators","code":"NAT","name":"National Startup Incubators & Accelerators — Directory","desc":"Well-known India incubators/accelerators outside IITB offering cohort-based acceleration, mentorship and seed capital across sectors (deep-tech, social impact, climate).","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.startupindia.gov.in/","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Incubators / Accelerators","code":"THUB","name":"T-Hub","desc":"T-Hub is the World's largest home for Startups, democratizing access for 10000+ startups.","stage":"Early-stage → Growth","stages":["early","growth"],"url":"https://www.t-hub.co/","email":"contact@t-hub.co","ver":"19 August 2026"},{"loc":"outside","cat":"Mentorship / Community / Fellowship","code":"STIN","name":"Startup India Hub / Mentorship programs","desc":"National startup portal offering DPIIT recognition, mentor connect, learning resources and scheme navigation for all Indian startups.","stage":"Any stage","stages":["idea","prototype","early","growth"],"url":"https://www.startupindia.gov.in/","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Prototyping Facilities","code":"STPI","name":"STPI Centres of Entrepreneurship / Maker labs","desc":"Govt-run tech incubation and prototyping/maker infrastructure (hardware, IoT, AI labs) across Indian cities.","stage":"Prototype","stages":["prototype"],"url":"https://www.stpi.in/","phone":"91-11-24628081","email":"webinfomgr@stpi.in","ver":"19 August 2026"},{"loc":"outside","cat":"IP & Legal","code":"SIPP","name":"Scheme for Startups Intellectual Property Protection (SIPP)","desc":"Govt-funded IP facilitators help DPIIT-recognised startups file patents/trademarks/designs; 80% patent fee rebate, 50% trademark fee rebate, fast-track examination.","stage":"Idea → Early-stage","stages":["idea","early"],"url":"https://www.startupindia.gov.in/content/sih/en/intellectual-property-rights.html","phone":"1-800-115-565","ver":"19 August 2026"},{"loc":"outside","cat":"Startup Ideas","code":"PSI","name":"ProblemSight — Startup Problem & Pain-Point Directory","desc":"a website which lists existing problems and pain points","url":"https://problemsight.com/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"RZP","name":"Razorpay Fix My Itch — Startup Problem Ideas","desc":"INDIA'S WISHLIST FOR FOUNDERS TO SOLVE","url":"https://razorpay.com/m/fix-my-itch/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"RDT","name":"Reddit SomebodyMakeThis — Community Problem Ideas","desc":"a community where people problems which are not yet solved","url":"https://www.reddit.com/r/SomebodyMakeThis/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Ideas","code":"YC","name":"Y Combinator — Requests for Startup Ideas","desc":"Problems which yc combinators wants founders to solve","url":"https://www.ycombinator.com/rfs","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Evaluators","code":"EQD","name":"Equidam — Startup Valuation & Benchmarking Tool","desc":"free startup evaluator which benchmarks your startup against existing startups","url":"https://www.equidam.com/","ver":"19 August 2026","stages":[]},{"loc":"outside","cat":"Startup Evaluators","code":"HKI","name":"HackIndia — AI Startup Idea Validator","desc":"free ai startup evaluator","url":"https://hackindia.org/career-guide/ai-startup-validator","ver":"19 August 2026","stages":[]}];
 
 const STAGES = [
   { key: "idea", label: "Idea" },
